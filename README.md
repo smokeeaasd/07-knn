@@ -1,4 +1,4 @@
-# machine_learn_0415
+# K-Nearest Neighbors (KNN)
 
 Projeto que reúne exercícios práticos e implementações do algoritmo **K-Nearest Neighbors (KNN)**, explorando a classificação em diferentes contextos como saúde, finanças e RH.
 
